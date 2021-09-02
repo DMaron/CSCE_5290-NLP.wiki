@@ -46,7 +46,7 @@ freq = nltk.FreqDist(clean_tokens)
 freq.plot(10, cumulative='False')
 `
 
-### Output image
+### Output image: ![Top 10 words](https://github.com/DMaron/CSCE_5290-NLP/blob/main/Screen%20Shot%202021-09-02%20at%205.14.29%20PM.png)
 
 
 Questions:
